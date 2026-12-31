@@ -1,0 +1,126 @@
+{
+ "default": {
+  "visibility": "company",
+  "roles": [
+   "employee"
+  ]
+ },
+ "rules": [
+  {
+   "folderId": "f0001",
+   "visibility": "restricted",
+   "roles": [
+    "owner",
+    "admin"
+   ]
+  },
+  {
+   "folderId": "f0002",
+   "visibility": "team",
+   "roles": [
+    "delivery-team"
+   ]
+  },
+  {
+   "folderId": "f0004",
+   "visibility": "restricted",
+   "roles": [
+    "security-office"
+   ]
+  },
+  {
+   "folderId": "f0010",
+   "visibility": "team",
+   "roles": [
+    "ops-team"
+   ]
+  },
+  {
+   "folderId": "f0014",
+   "visibility": "company",
+   "roles": [
+    "manager"
+   ]
+  },
+  {
+   "folderId": "f0026",
+   "visibility": "restricted",
+   "roles": [
+    "owner",
+    "admin"
+   ]
+  },
+  {
+   "folderId": "f0031",
+   "visibility": "team",
+   "roles": [
+    "delivery-team"
+   ]
+  },
+  {
+   "folderId": "f0050",
+   "visibility": "team",
+   "roles": [
+    "ops-team"
+   ]
+  },
+  {
+   "folderId": "f0067",
+   "visibility": "restricted",
+   "roles": [
+    "security-office"
+   ]
+  },
+  {
+   "folderId": "f0089",
+   "visibility": "company",
+   "roles": [
+    "manager"
+   ]
+  },
+  {
+   "folderId": "f0102",
+   "visibility": "company",
+   "roles": [
+    "employee",
+    "contractor"
+   ]
+  },
+  {
+   "folderId": "f0145",
+   "visibility": "restricted",
+   "roles": [
+    "owner",
+    "admin"
+   ]
+  },
+  {
+   "folderId": "f0188",
+   "visibility": "team",
+   "roles": [
+    "delivery-team"
+   ]
+  },
+  {
+   "folderId": "f0233",
+   "visibility": "team",
+   "roles": [
+    "ops-team"
+   ]
+  },
+  {
+   "folderId": "f0271",
+   "visibility": "company",
+   "roles": [
+    "manager"
+   ]
+  },
+  {
+   "folderId": "f0301",
+   "visibility": "restricted",
+   "roles": [
+    "security-office"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+@page "/permissions"
+@inject JsonKnowledgeStore Store
+
+<PageTitle>权限</PageTitle>
+
+<h1>权限</h1>
+
+<p class="summary">
+    共 <span data-testid="perm-total">@rows.Count</span> 个文件夹，其中
+    <span data-testid="perm-explicit-total">@rows.Count(r => r.Explicit is not null)</span> 个单独设置了权限。
+</p>
+
+<ul class="perm-list" data-testid="perm-list">
+    @foreach (var r in rows)
+    {
+        <li class="perm-row" data-folder-id="@r.FolderId"
+            data-explicit="@(r.Explicit is null ? "false" : "true")"
+            data-effective-visibility="@r.Effective.Visibility"
+            data-source="@r.Source"
+            data-source-folder-id="@(r.SourceFolderId ?? "")">
+            <span class="perm-name">@(folderNames.TryGetValue(r.FolderId, out var n) ? n : r.FolderId)</span>
+            <span class="perm-value">@r.Effective.Visibility · @string.Join(",", r.Effective.Roles)</span>
+            <span class="perm-tag">@(r.Explicit is null ? "继承" : "单独设置")</span>
+        </li>
+    }
+</ul>
+
+<span data-testid="ready" data-ready="@(ready ? "1" : "0")" hidden></span>
+
+@code {
+    private List<PermissionView> rows = new();
+    private Dictionary<string, string> folderNames = new();
+    private bool ready;
+
+    protected override void OnInitialized()
+    {
+        var listed = Store.List();
+        folderNames = listed.Folders.ToDictionary(f => f.Id, f => f.Name);
+        rows = listed.Folders
+            .Select(f => Store.Permissions(f.Id))
+            .Where(p => p is not null)
+            .Select(p => p!)
+            .ToList();
+    }
+
+    protected override void OnAfterRender(bool firstRender)
+    {
+        if (firstRender)
+        {
+            ready = true;
+            StateHasChanged();
+        }
+    }
+}

@@ -1,0 +1,79 @@
+@page "/folders"
+@inject JsonKnowledgeStore Store
+
+<PageTitle>知识目录</PageTitle>
+
+<h1>知识目录</h1>
+
+<div class="panel" data-testid="move-panel">
+    <label>
+        要移动的文件夹
+        <select data-testid="move-folder" @bind="moveFolderId">
+            @foreach (var f in folders)
+            {
+                <option value="@f.Id">@f.Name（@f.Id）</option>
+            }
+        </select>
+    </label>
+    <label>
+        移动到
+        <select data-testid="move-target" @bind="moveTargetId">
+            @foreach (var f in folders)
+            {
+                <option value="@f.Id">@f.Name（@f.Id）</option>
+            }
+        </select>
+    </label>
+    <button data-testid="move-button" @onclick="DoMove">移动</button>
+    <span class="message" data-testid="move-message">@moveMessage</span>
+</div>
+
+<ul class="folder-tree" data-testid="folder-tree">
+    @foreach (var f in folders)
+    {
+        <li class="folder-row" data-folder-id="@f.Id" data-parent-id="@f.ParentId" data-depth="@f.Depth" data-doc-count="@f.DocCount"
+            style="padding-left:@((f.Depth - 1) * 16 + 8)px">
+            <span class="folder-name">@f.Name</span>
+            <span class="folder-count">@f.DocCount 篇</span>
+        </li>
+    }
+</ul>
+
+<span data-testid="ready" data-ready="@(ready ? "1" : "0")" hidden></span>
+
+@code {
+    private List<FolderSummary> folders = new();
+    private string moveFolderId = "";
+    private string moveTargetId = "";
+    private string moveMessage = "";
+    private bool ready;
+
+    protected override void OnInitialized()
+    {
+        folders = Store.List().Folders;
+        moveFolderId = folders.FirstOrDefault()?.Id ?? "";
+        moveTargetId = folders.FirstOrDefault()?.Id ?? "";
+    }
+
+    protected override void OnAfterRender(bool firstRender)
+    {
+        if (firstRender)
+        {
+            ready = true;
+            StateHasChanged();
+        }
+    }
+
+    private void DoMove()
+    {
+        var target = string.IsNullOrEmpty(moveTargetId) ? null : moveTargetId;
+        var result = Store.Move(moveFolderId, target);
+        if (!result.Ok)
+        {
+            moveMessage = result.Message ?? "移动失败";
+            return;
+        }
+        folders = Store.List().Folders;
+        moveMessage = "已移动";
+    }
+}

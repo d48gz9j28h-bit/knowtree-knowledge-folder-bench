@@ -1,0 +1,6 @@
+bin/
+obj/
+data/folders.json
+data/documents.json
+data/permissions.json
+*.user

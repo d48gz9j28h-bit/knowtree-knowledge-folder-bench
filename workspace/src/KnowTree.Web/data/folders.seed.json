@@ -1,0 +1,2242 @@
+[
+ {
+  "id": "f0001",
+  "name": "产品手册",
+  "parentId": null,
+  "docCount": 270,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0002",
+  "name": "交付与实施",
+  "parentId": null,
+  "docCount": 289,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0003",
+  "name": "运维手册",
+  "parentId": null,
+  "docCount": 309,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0004",
+  "name": "研发规范",
+  "parentId": null,
+  "docCount": 312,
+  "permissionSourceId": "f0004"
+ },
+ {
+  "id": "f0005",
+  "name": "客户成功",
+  "parentId": null,
+  "docCount": 320,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0006",
+  "name": "上线检查 001",
+  "parentId": "f0001",
+  "docCount": 69,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0007",
+  "name": "上线检查 002",
+  "parentId": "f0002",
+  "docCount": 67,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0008",
+  "name": "进阶用法 003",
+  "parentId": "f0003",
+  "docCount": 57,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0009",
+  "name": "权限申请 004",
+  "parentId": "f0004",
+  "docCount": 84,
+  "permissionSourceId": "f0004"
+ },
+ {
+  "id": "f0010",
+  "name": "应急预案 005",
+  "parentId": "f0005",
+  "docCount": 69,
+  "permissionSourceId": "f0010"
+ },
+ {
+  "id": "f0011",
+  "name": "备份恢复 006",
+  "parentId": "f0001",
+  "docCount": 56,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0012",
+  "name": "合同模板 007",
+  "parentId": "f0002",
+  "docCount": 71,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0013",
+  "name": "数据迁移 008",
+  "parentId": "f0003",
+  "docCount": 85,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0014",
+  "name": "测试计划 009",
+  "parentId": "f0004",
+  "docCount": 72,
+  "permissionSourceId": "f0014"
+ },
+ {
+  "id": "f0015",
+  "name": "发布流程 010",
+  "parentId": "f0005",
+  "docCount": 83,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0016",
+  "name": "进阶用法 011",
+  "parentId": "f0001",
+  "docCount": 76,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0017",
+  "name": "应急预案 012",
+  "parentId": "f0002",
+  "docCount": 83,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0018",
+  "name": "活动策划 013",
+  "parentId": "f0003",
+  "docCount": 82,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0019",
+  "name": "性能调优 014",
+  "parentId": "f0004",
+  "docCount": 81,
+  "permissionSourceId": "f0004"
+ },
+ {
+  "id": "f0020",
+  "name": "采购流程 015",
+  "parentId": "f0005",
+  "docCount": 93,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0021",
+  "name": "发布流程 016",
+  "parentId": "f0001",
+  "docCount": 69,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0022",
+  "name": "设计文档 017",
+  "parentId": "f0002",
+  "docCount": 68,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0023",
+  "name": "备份恢复 018",
+  "parentId": "f0003",
+  "docCount": 82,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0024",
+  "name": "质量报告 019",
+  "parentId": "f0004",
+  "docCount": 74,
+  "permissionSourceId": "f0004"
+ },
+ {
+  "id": "f0025",
+  "name": "测试计划 020",
+  "parentId": "f0005",
+  "docCount": 74,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0026",
+  "name": "数据字典 021",
+  "parentId": "f0006",
+  "docCount": 25,
+  "permissionSourceId": "f0026"
+ },
+ {
+  "id": "f0027",
+  "name": "进阶用法 022",
+  "parentId": "f0007",
+  "docCount": 24,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0028",
+  "name": "内部资料 023",
+  "parentId": "f0008",
+  "docCount": 20,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0029",
+  "name": "系统集成 024",
+  "parentId": "f0009",
+  "docCount": 21,
+  "permissionSourceId": "f0004"
+ },
+ {
+  "id": "f0030",
+  "name": "值班手册 025",
+  "parentId": "f0010",
+  "docCount": 20,
+  "permissionSourceId": "f0010"
+ },
+ {
+  "id": "f0031",
+  "name": "公告通知 026",
+  "parentId": "f0011",
+  "docCount": 15,
+  "permissionSourceId": "f0031"
+ },
+ {
+  "id": "f0032",
+  "name": "活动策划 027",
+  "parentId": "f0012",
+  "docCount": 16,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0033",
+  "name": "采购流程 028",
+  "parentId": "f0013",
+  "docCount": 37,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0034",
+  "name": "常见问题 029",
+  "parentId": "f0014",
+  "docCount": 17,
+  "permissionSourceId": "f0014"
+ },
+ {
+  "id": "f0035",
+  "name": "资产清单 030",
+  "parentId": "f0015",
+  "docCount": 33,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0036",
+  "name": "值班手册 031",
+  "parentId": "f0016",
+  "docCount": 26,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0037",
+  "name": "升级指南 032",
+  "parentId": "f0017",
+  "docCount": 23,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0038",
+  "name": "监控告警 033",
+  "parentId": "f0018",
+  "docCount": 21,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0039",
+  "name": "备份恢复 034",
+  "parentId": "f0019",
+  "docCount": 26,
+  "permissionSourceId": "f0004"
+ },
+ {
+  "id": "f0040",
+  "name": "活动策划 035",
+  "parentId": "f0020",
+  "docCount": 22,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0041",
+  "name": "回滚预案 036",
+  "parentId": "f0021",
+  "docCount": 24,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0042",
+  "name": "变更记录 037",
+  "parentId": "f0022",
+  "docCount": 26,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0043",
+  "name": "数据迁移 038",
+  "parentId": "f0023",
+  "docCount": 18,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0044",
+  "name": "监控告警 039",
+  "parentId": "f0024",
+  "docCount": 24,
+  "permissionSourceId": "f0004"
+ },
+ {
+  "id": "f0045",
+  "name": "合同模板 040",
+  "parentId": "f0025",
+  "docCount": 18,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0046",
+  "name": "季度总结 041",
+  "parentId": "f0006",
+  "docCount": 26,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0047",
+  "name": "常见问题 042",
+  "parentId": "f0007",
+  "docCount": 26,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0048",
+  "name": "模板库 043",
+  "parentId": "f0008",
+  "docCount": 17,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0049",
+  "name": "系统集成 044",
+  "parentId": "f0009",
+  "docCount": 27,
+  "permissionSourceId": "f0004"
+ },
+ {
+  "id": "f0050",
+  "name": "巡检清单 045",
+  "parentId": "f0010",
+  "docCount": 16,
+  "permissionSourceId": "f0050"
+ },
+ {
+  "id": "f0051",
+  "name": "审批流 046",
+  "parentId": "f0011",
+  "docCount": 24,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0052",
+  "name": "配置说明 047",
+  "parentId": "f0012",
+  "docCount": 26,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0053",
+  "name": "监控告警 048",
+  "parentId": "f0013",
+  "docCount": 26,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0054",
+  "name": "版本记录 049",
+  "parentId": "f0014",
+  "docCount": 23,
+  "permissionSourceId": "f0014"
+ },
+ {
+  "id": "f0055",
+  "name": "审批流 050",
+  "parentId": "f0015",
+  "docCount": 25,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0056",
+  "name": "术语表 051",
+  "parentId": "f0016",
+  "docCount": 20,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0057",
+  "name": "数据字典 052",
+  "parentId": "f0017",
+  "docCount": 26,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0058",
+  "name": "会议纪要 053",
+  "parentId": "f0018",
+  "docCount": 33,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0059",
+  "name": "活动策划 054",
+  "parentId": "f0019",
+  "docCount": 24,
+  "permissionSourceId": "f0004"
+ },
+ {
+  "id": "f0060",
+  "name": "常见问题 055",
+  "parentId": "f0020",
+  "docCount": 34,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0061",
+  "name": "绩效考核 056",
+  "parentId": "f0021",
+  "docCount": 21,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0062",
+  "name": "报表说明 057",
+  "parentId": "f0022",
+  "docCount": 25,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0063",
+  "name": "回滚预案 058",
+  "parentId": "f0023",
+  "docCount": 34,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0064",
+  "name": "资产清单 059",
+  "parentId": "f0024",
+  "docCount": 16,
+  "permissionSourceId": "f0004"
+ },
+ {
+  "id": "f0065",
+  "name": "上线检查 060",
+  "parentId": "f0025",
+  "docCount": 25,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0066",
+  "name": "权限模型 061",
+  "parentId": "f0006",
+  "docCount": 10,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0067",
+  "name": "上线检查 062",
+  "parentId": "f0007",
+  "docCount": 8,
+  "permissionSourceId": "f0067"
+ },
+ {
+  "id": "f0068",
+  "name": "模板库 063",
+  "parentId": "f0008",
+  "docCount": 8,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0069",
+  "name": "质量报告 064",
+  "parentId": "f0009",
+  "docCount": 15,
+  "permissionSourceId": "f0004"
+ },
+ {
+  "id": "f0070",
+  "name": "系统集成 065",
+  "parentId": "f0010",
+  "docCount": 15,
+  "permissionSourceId": "f0010"
+ },
+ {
+  "id": "f0071",
+  "name": "会议纪要 066",
+  "parentId": "f0011",
+  "docCount": 3,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0072",
+  "name": "入门指南 067",
+  "parentId": "f0012",
+  "docCount": 10,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0073",
+  "name": "数据迁移 068",
+  "parentId": "f0013",
+  "docCount": 10,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0074",
+  "name": "常见问题 069",
+  "parentId": "f0014",
+  "docCount": 15,
+  "permissionSourceId": "f0014"
+ },
+ {
+  "id": "f0075",
+  "name": "安全基线 070",
+  "parentId": "f0015",
+  "docCount": 17,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0076",
+  "name": "招聘流程 071",
+  "parentId": "f0016",
+  "docCount": 19,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0077",
+  "name": "权限申请 072",
+  "parentId": "f0017",
+  "docCount": 18,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0078",
+  "name": "审批流 073",
+  "parentId": "f0018",
+  "docCount": 13,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0079",
+  "name": "年度计划 074",
+  "parentId": "f0019",
+  "docCount": 13,
+  "permissionSourceId": "f0004"
+ },
+ {
+  "id": "f0080",
+  "name": "故障复盘 075",
+  "parentId": "f0020",
+  "docCount": 18,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0081",
+  "name": "内部资料 076",
+  "parentId": "f0021",
+  "docCount": 6,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0082",
+  "name": "监控告警 077",
+  "parentId": "f0022",
+  "docCount": 10,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0083",
+  "name": "上线检查 078",
+  "parentId": "f0023",
+  "docCount": 17,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0084",
+  "name": "测试计划 079",
+  "parentId": "f0024",
+  "docCount": 13,
+  "permissionSourceId": "f0004"
+ },
+ {
+  "id": "f0085",
+  "name": "版本记录 080",
+  "parentId": "f0025",
+  "docCount": 15,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0086",
+  "name": "配置说明 081",
+  "parentId": "f0006",
+  "docCount": 7,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0087",
+  "name": "环境说明 082",
+  "parentId": "f0007",
+  "docCount": 7,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0088",
+  "name": "审批流 083",
+  "parentId": "f0008",
+  "docCount": 9,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0089",
+  "name": "进阶用法 084",
+  "parentId": "f0009",
+  "docCount": 16,
+  "permissionSourceId": "f0089"
+ },
+ {
+  "id": "f0090",
+  "name": "升级指南 085",
+  "parentId": "f0010",
+  "docCount": 17,
+  "permissionSourceId": "f0010"
+ },
+ {
+  "id": "f0091",
+  "name": "性能调优 086",
+  "parentId": "f0011",
+  "docCount": 12,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0092",
+  "name": "常见问题 087",
+  "parentId": "f0012",
+  "docCount": 17,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0093",
+  "name": "会议纪要 088",
+  "parentId": "f0013",
+  "docCount": 10,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0094",
+  "name": "权限模型 089",
+  "parentId": "f0014",
+  "docCount": 14,
+  "permissionSourceId": "f0014"
+ },
+ {
+  "id": "f0095",
+  "name": "合同模板 090",
+  "parentId": "f0015",
+  "docCount": 7,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0096",
+  "name": "采购流程 091",
+  "parentId": "f0016",
+  "docCount": 11,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0097",
+  "name": "性能调优 092",
+  "parentId": "f0017",
+  "docCount": 14,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0098",
+  "name": "入门指南 093",
+  "parentId": "f0018",
+  "docCount": 13,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0099",
+  "name": "上线检查 094",
+  "parentId": "f0019",
+  "docCount": 17,
+  "permissionSourceId": "f0004"
+ },
+ {
+  "id": "f0100",
+  "name": "草稿箱 095",
+  "parentId": "f0020",
+  "docCount": 16,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0101",
+  "name": "培训计划 096",
+  "parentId": "f0021",
+  "docCount": 15,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0102",
+  "name": "测试计划 097",
+  "parentId": "f0022",
+  "docCount": 5,
+  "permissionSourceId": "f0102"
+ },
+ {
+  "id": "f0103",
+  "name": "故障排查 098",
+  "parentId": "f0023",
+  "docCount": 12,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0104",
+  "name": "上线检查 099",
+  "parentId": "f0024",
+  "docCount": 19,
+  "permissionSourceId": "f0004"
+ },
+ {
+  "id": "f0105",
+  "name": "年度计划 100",
+  "parentId": "f0025",
+  "docCount": 14,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0106",
+  "name": "数据字典 101",
+  "parentId": "f0026",
+  "docCount": 10,
+  "permissionSourceId": "f0026"
+ },
+ {
+  "id": "f0107",
+  "name": "监控告警 102",
+  "parentId": "f0026",
+  "docCount": 13,
+  "permissionSourceId": "f0026"
+ },
+ {
+  "id": "f0108",
+  "name": "性能调优 103",
+  "parentId": "f0027",
+  "docCount": 10,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0109",
+  "name": "故障排查 104",
+  "parentId": "f0027",
+  "docCount": 11,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0110",
+  "name": "供应商资料 105",
+  "parentId": "f0028",
+  "docCount": 9,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0111",
+  "name": "账号管理 106",
+  "parentId": "f0028",
+  "docCount": 10,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0112",
+  "name": "草稿箱 107",
+  "parentId": "f0029",
+  "docCount": 5,
+  "permissionSourceId": "f0004"
+ },
+ {
+  "id": "f0113",
+  "name": "接口示例 108",
+  "parentId": "f0029",
+  "docCount": 15,
+  "permissionSourceId": "f0004"
+ },
+ {
+  "id": "f0114",
+  "name": "版本记录 109",
+  "parentId": "f0030",
+  "docCount": 13,
+  "permissionSourceId": "f0010"
+ },
+ {
+  "id": "f0115",
+  "name": "权限申请 110",
+  "parentId": "f0030",
+  "docCount": 3,
+  "permissionSourceId": "f0010"
+ },
+ {
+  "id": "f0116",
+  "name": "设计文档 111",
+  "parentId": "f0031",
+  "docCount": 5,
+  "permissionSourceId": "f0031"
+ },
+ {
+  "id": "f0117",
+  "name": "环境说明 112",
+  "parentId": "f0031",
+  "docCount": 8,
+  "permissionSourceId": "f0031"
+ },
+ {
+  "id": "f0118",
+  "name": "故障排查 113",
+  "parentId": "f0032",
+  "docCount": 8,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0119",
+  "name": "应急预案 114",
+  "parentId": "f0032",
+  "docCount": 4,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0120",
+  "name": "备份恢复 115",
+  "parentId": "f0033",
+  "docCount": 15,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0121",
+  "name": "合同模板 116",
+  "parentId": "f0033",
+  "docCount": 15,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0122",
+  "name": "备份恢复 117",
+  "parentId": "f0034",
+  "docCount": 9,
+  "permissionSourceId": "f0014"
+ },
+ {
+  "id": "f0123",
+  "name": "资产清单 118",
+  "parentId": "f0034",
+  "docCount": 2,
+  "permissionSourceId": "f0014"
+ },
+ {
+  "id": "f0124",
+  "name": "环境说明 119",
+  "parentId": "f0035",
+  "docCount": 16,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0125",
+  "name": "数据字典 120",
+  "parentId": "f0035",
+  "docCount": 12,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0126",
+  "name": "监控告警 121",
+  "parentId": "f0036",
+  "docCount": 8,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0127",
+  "name": "账号管理 122",
+  "parentId": "f0036",
+  "docCount": 10,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0128",
+  "name": "入职指引 123",
+  "parentId": "f0037",
+  "docCount": 13,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0129",
+  "name": "应急预案 124",
+  "parentId": "f0037",
+  "docCount": 6,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0130",
+  "name": "安全基线 125",
+  "parentId": "f0038",
+  "docCount": 11,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0131",
+  "name": "系统集成 126",
+  "parentId": "f0038",
+  "docCount": 8,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0132",
+  "name": "设计文档 127",
+  "parentId": "f0039",
+  "docCount": 12,
+  "permissionSourceId": "f0004"
+ },
+ {
+  "id": "f0133",
+  "name": "备份恢复 128",
+  "parentId": "f0039",
+  "docCount": 12,
+  "permissionSourceId": "f0004"
+ },
+ {
+  "id": "f0134",
+  "name": "容量规划 129",
+  "parentId": "f0040",
+  "docCount": 10,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0135",
+  "name": "业务流程 130",
+  "parentId": "f0040",
+  "docCount": 6,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0136",
+  "name": "资产清单 131",
+  "parentId": "f0041",
+  "docCount": 16,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0137",
+  "name": "环境说明 132",
+  "parentId": "f0041",
+  "docCount": 6,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0138",
+  "name": "绩效考核 133",
+  "parentId": "f0042",
+  "docCount": 14,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0139",
+  "name": "审批流 134",
+  "parentId": "f0042",
+  "docCount": 10,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0140",
+  "name": "数据字典 135",
+  "parentId": "f0043",
+  "docCount": 9,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0141",
+  "name": "升级指南 136",
+  "parentId": "f0043",
+  "docCount": 5,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0142",
+  "name": "值班手册 137",
+  "parentId": "f0044",
+  "docCount": 15,
+  "permissionSourceId": "f0004"
+ },
+ {
+  "id": "f0143",
+  "name": "测试计划 138",
+  "parentId": "f0044",
+  "docCount": 7,
+  "permissionSourceId": "f0004"
+ },
+ {
+  "id": "f0144",
+  "name": "值班手册 139",
+  "parentId": "f0045",
+  "docCount": 6,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0145",
+  "name": "术语表 140",
+  "parentId": "f0045",
+  "docCount": 11,
+  "permissionSourceId": "f0145"
+ },
+ {
+  "id": "f0146",
+  "name": "培训计划 141",
+  "parentId": "f0046",
+  "docCount": 13,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0147",
+  "name": "外部共享 142",
+  "parentId": "f0046",
+  "docCount": 10,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0148",
+  "name": "安全基线 143",
+  "parentId": "f0047",
+  "docCount": 15,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0149",
+  "name": "环境说明 144",
+  "parentId": "f0047",
+  "docCount": 5,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0150",
+  "name": "配置说明 145",
+  "parentId": "f0048",
+  "docCount": 6,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0151",
+  "name": "风险清单 146",
+  "parentId": "f0048",
+  "docCount": 8,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0152",
+  "name": "培训材料 147",
+  "parentId": "f0049",
+  "docCount": 14,
+  "permissionSourceId": "f0004"
+ },
+ {
+  "id": "f0153",
+  "name": "培训计划 148",
+  "parentId": "f0049",
+  "docCount": 8,
+  "permissionSourceId": "f0004"
+ },
+ {
+  "id": "f0154",
+  "name": "采购流程 149",
+  "parentId": "f0050",
+  "docCount": 9,
+  "permissionSourceId": "f0050"
+ },
+ {
+  "id": "f0155",
+  "name": "版本记录 150",
+  "parentId": "f0050",
+  "docCount": 6,
+  "permissionSourceId": "f0050"
+ },
+ {
+  "id": "f0156",
+  "name": "停用资料 151",
+  "parentId": "f0051",
+  "docCount": 10,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0157",
+  "name": "模板库 152",
+  "parentId": "f0051",
+  "docCount": 11,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0158",
+  "name": "应急预案 153",
+  "parentId": "f0052",
+  "docCount": 12,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0159",
+  "name": "培训材料 154",
+  "parentId": "f0052",
+  "docCount": 11,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0160",
+  "name": "报表说明 155",
+  "parentId": "f0053",
+  "docCount": 11,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0161",
+  "name": "费用预算 156",
+  "parentId": "f0053",
+  "docCount": 10,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0162",
+  "name": "供应商资料 157",
+  "parentId": "f0054",
+  "docCount": 10,
+  "permissionSourceId": "f0014"
+ },
+ {
+  "id": "f0163",
+  "name": "采购流程 158",
+  "parentId": "f0054",
+  "docCount": 11,
+  "permissionSourceId": "f0014"
+ },
+ {
+  "id": "f0164",
+  "name": "备份恢复 159",
+  "parentId": "f0055",
+  "docCount": 11,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0165",
+  "name": "上线检查 160",
+  "parentId": "f0055",
+  "docCount": 12,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0166",
+  "name": "案例复盘 161",
+  "parentId": "f0056",
+  "docCount": 5,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0167",
+  "name": "活动策划 162",
+  "parentId": "f0056",
+  "docCount": 11,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0168",
+  "name": "故障排查 163",
+  "parentId": "f0057",
+  "docCount": 14,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0169",
+  "name": "监控告警 164",
+  "parentId": "f0057",
+  "docCount": 8,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0170",
+  "name": "监控告警 165",
+  "parentId": "f0058",
+  "docCount": 13,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0171",
+  "name": "采购流程 166",
+  "parentId": "f0058",
+  "docCount": 15,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0172",
+  "name": "培训计划 167",
+  "parentId": "f0059",
+  "docCount": 10,
+  "permissionSourceId": "f0004"
+ },
+ {
+  "id": "f0173",
+  "name": "权限申请 168",
+  "parentId": "f0059",
+  "docCount": 12,
+  "permissionSourceId": "f0004"
+ },
+ {
+  "id": "f0174",
+  "name": "进阶用法 169",
+  "parentId": "f0060",
+  "docCount": 12,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0175",
+  "name": "停用资料 170",
+  "parentId": "f0060",
+  "docCount": 18,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0176",
+  "name": "上线检查 171",
+  "parentId": "f0061",
+  "docCount": 13,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0177",
+  "name": "草稿箱 172",
+  "parentId": "f0061",
+  "docCount": 4,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0178",
+  "name": "试点项目 173",
+  "parentId": "f0062",
+  "docCount": 7,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0179",
+  "name": "值班手册 174",
+  "parentId": "f0062",
+  "docCount": 17,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0180",
+  "name": "接口示例 175",
+  "parentId": "f0063",
+  "docCount": 19,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0181",
+  "name": "入职指引 176",
+  "parentId": "f0063",
+  "docCount": 13,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0182",
+  "name": "升级指南 177",
+  "parentId": "f0064",
+  "docCount": 6,
+  "permissionSourceId": "f0004"
+ },
+ {
+  "id": "f0183",
+  "name": "停用资料 178",
+  "parentId": "f0064",
+  "docCount": 7,
+  "permissionSourceId": "f0004"
+ },
+ {
+  "id": "f0184",
+  "name": "数据迁移 179",
+  "parentId": "f0065",
+  "docCount": 10,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0185",
+  "name": "活动策划 180",
+  "parentId": "f0065",
+  "docCount": 12,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0186",
+  "name": "术语表 181",
+  "parentId": "f0066",
+  "docCount": 6,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0187",
+  "name": "会议纪要 182",
+  "parentId": "f0067",
+  "docCount": 3,
+  "permissionSourceId": "f0067"
+ },
+ {
+  "id": "f0188",
+  "name": "业务流程 183",
+  "parentId": "f0068",
+  "docCount": 4,
+  "permissionSourceId": "f0188"
+ },
+ {
+  "id": "f0189",
+  "name": "资产清单 184",
+  "parentId": "f0069",
+  "docCount": 14,
+  "permissionSourceId": "f0004"
+ },
+ {
+  "id": "f0190",
+  "name": "账号管理 185",
+  "parentId": "f0070",
+  "docCount": 9,
+  "permissionSourceId": "f0010"
+ },
+ {
+  "id": "f0191",
+  "name": "环境说明 186",
+  "parentId": "f0071",
+  "docCount": 2,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0192",
+  "name": "应急预案 187",
+  "parentId": "f0072",
+  "docCount": 5,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0193",
+  "name": "变更记录 188",
+  "parentId": "f0073",
+  "docCount": 5,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0194",
+  "name": "性能调优 189",
+  "parentId": "f0074",
+  "docCount": 11,
+  "permissionSourceId": "f0014"
+ },
+ {
+  "id": "f0195",
+  "name": "数据字典 190",
+  "parentId": "f0075",
+  "docCount": 15,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0196",
+  "name": "容量规划 191",
+  "parentId": "f0076",
+  "docCount": 17,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0197",
+  "name": "业务流程 192",
+  "parentId": "f0077",
+  "docCount": 15,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0198",
+  "name": "风险清单 193",
+  "parentId": "f0078",
+  "docCount": 9,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0199",
+  "name": "采购流程 194",
+  "parentId": "f0079",
+  "docCount": 12,
+  "permissionSourceId": "f0004"
+ },
+ {
+  "id": "f0200",
+  "name": "报表说明 195",
+  "parentId": "f0080",
+  "docCount": 17,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0201",
+  "name": "业务流程 196",
+  "parentId": "f0081",
+  "docCount": 4,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0202",
+  "name": "业务流程 197",
+  "parentId": "f0082",
+  "docCount": 9,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0203",
+  "name": "常见问题 198",
+  "parentId": "f0083",
+  "docCount": 15,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0204",
+  "name": "评审记录 199",
+  "parentId": "f0084",
+  "docCount": 6,
+  "permissionSourceId": "f0004"
+ },
+ {
+  "id": "f0205",
+  "name": "变更记录 200",
+  "parentId": "f0085",
+  "docCount": 13,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0206",
+  "name": "故障排查 201",
+  "parentId": "f0086",
+  "docCount": 6,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0207",
+  "name": "数据字典 202",
+  "parentId": "f0087",
+  "docCount": 3,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0208",
+  "name": "部署手册 203",
+  "parentId": "f0088",
+  "docCount": 7,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0209",
+  "name": "权限申请 204",
+  "parentId": "f0089",
+  "docCount": 13,
+  "permissionSourceId": "f0089"
+ },
+ {
+  "id": "f0210",
+  "name": "归档资料 205",
+  "parentId": "f0090",
+  "docCount": 12,
+  "permissionSourceId": "f0010"
+ },
+ {
+  "id": "f0211",
+  "name": "内部资料 206",
+  "parentId": "f0091",
+  "docCount": 9,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0212",
+  "name": "培训计划 207",
+  "parentId": "f0092",
+  "docCount": 16,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0213",
+  "name": "发布流程 208",
+  "parentId": "f0093",
+  "docCount": 7,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0214",
+  "name": "变更记录 209",
+  "parentId": "f0094",
+  "docCount": 11,
+  "permissionSourceId": "f0014"
+ },
+ {
+  "id": "f0215",
+  "name": "权限模型 210",
+  "parentId": "f0095",
+  "docCount": 5,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0216",
+  "name": "质量报告 211",
+  "parentId": "f0096",
+  "docCount": 8,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0217",
+  "name": "接口说明 212",
+  "parentId": "f0097",
+  "docCount": 11,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0218",
+  "name": "进阶用法 213",
+  "parentId": "f0098",
+  "docCount": 10,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0219",
+  "name": "备份恢复 214",
+  "parentId": "f0099",
+  "docCount": 14,
+  "permissionSourceId": "f0004"
+ },
+ {
+  "id": "f0220",
+  "name": "接口示例 215",
+  "parentId": "f0100",
+  "docCount": 10,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0221",
+  "name": "入门指南 216",
+  "parentId": "f0101",
+  "docCount": 13,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0222",
+  "name": "业务流程 217",
+  "parentId": "f0102",
+  "docCount": 3,
+  "permissionSourceId": "f0102"
+ },
+ {
+  "id": "f0223",
+  "name": "接口说明 218",
+  "parentId": "f0103",
+  "docCount": 11,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0224",
+  "name": "权限申请 219",
+  "parentId": "f0104",
+  "docCount": 15,
+  "permissionSourceId": "f0004"
+ },
+ {
+  "id": "f0225",
+  "name": "进阶用法 220",
+  "parentId": "f0105",
+  "docCount": 10,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0226",
+  "name": "系统集成 221",
+  "parentId": "f0148",
+  "docCount": 9,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0227",
+  "name": "权限模型 222",
+  "parentId": "f0161",
+  "docCount": 6,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0228",
+  "name": "部署手册 223",
+  "parentId": "f0132",
+  "docCount": 8,
+  "permissionSourceId": "f0004"
+ },
+ {
+  "id": "f0229",
+  "name": "培训材料 224",
+  "parentId": "f0214",
+  "docCount": 10,
+  "permissionSourceId": "f0014"
+ },
+ {
+  "id": "f0230",
+  "name": "试点项目 225",
+  "parentId": "f0173",
+  "docCount": 5,
+  "permissionSourceId": "f0004"
+ },
+ {
+  "id": "f0231",
+  "name": "升级指南 226",
+  "parentId": "f0204",
+  "docCount": 3,
+  "permissionSourceId": "f0004"
+ },
+ {
+  "id": "f0232",
+  "name": "数据字典 227",
+  "parentId": "f0166",
+  "docCount": 3,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0233",
+  "name": "归档资料 228",
+  "parentId": "f0145",
+  "docCount": 5,
+  "permissionSourceId": "f0233"
+ },
+ {
+  "id": "f0234",
+  "name": "活动策划 229",
+  "parentId": "f0114",
+  "docCount": 8,
+  "permissionSourceId": "f0010"
+ },
+ {
+  "id": "f0235",
+  "name": "容量规划 230",
+  "parentId": "f0190",
+  "docCount": 7,
+  "permissionSourceId": "f0010"
+ },
+ {
+  "id": "f0236",
+  "name": "性能调优 231",
+  "parentId": "f0163",
+  "docCount": 5,
+  "permissionSourceId": "f0014"
+ },
+ {
+  "id": "f0237",
+  "name": "停用资料 232",
+  "parentId": "f0157",
+  "docCount": 7,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0238",
+  "name": "归档资料 233",
+  "parentId": "f0152",
+  "docCount": 7,
+  "permissionSourceId": "f0004"
+ },
+ {
+  "id": "f0239",
+  "name": "常见问题 234",
+  "parentId": "f0176",
+  "docCount": 10,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0240",
+  "name": "发布流程 235",
+  "parentId": "f0186",
+  "docCount": 4,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0241",
+  "name": "招聘流程 236",
+  "parentId": "f0170",
+  "docCount": 4,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0242",
+  "name": "升级指南 237",
+  "parentId": "f0181",
+  "docCount": 8,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0243",
+  "name": "审批流 238",
+  "parentId": "f0164",
+  "docCount": 4,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0244",
+  "name": "外部共享 239",
+  "parentId": "f0199",
+  "docCount": 6,
+  "permissionSourceId": "f0004"
+ },
+ {
+  "id": "f0245",
+  "name": "部署手册 240",
+  "parentId": "f0124",
+  "docCount": 9,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0246",
+  "name": "合同模板 241",
+  "parentId": "f0210",
+  "docCount": 4,
+  "permissionSourceId": "f0010"
+ },
+ {
+  "id": "f0247",
+  "name": "应急预案 242",
+  "parentId": "f0150",
+  "docCount": 2,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0248",
+  "name": "案例复盘 243",
+  "parentId": "f0142",
+  "docCount": 9,
+  "permissionSourceId": "f0004"
+ },
+ {
+  "id": "f0249",
+  "name": "入门指南 244",
+  "parentId": "f0172",
+  "docCount": 6,
+  "permissionSourceId": "f0004"
+ },
+ {
+  "id": "f0250",
+  "name": "值班手册 245",
+  "parentId": "f0223",
+  "docCount": 7,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0251",
+  "name": "采购流程 246",
+  "parentId": "f0189",
+  "docCount": 11,
+  "permissionSourceId": "f0004"
+ },
+ {
+  "id": "f0252",
+  "name": "接口示例 247",
+  "parentId": "f0219",
+  "docCount": 7,
+  "permissionSourceId": "f0004"
+ },
+ {
+  "id": "f0253",
+  "name": "草稿箱 248",
+  "parentId": "f0133",
+  "docCount": 6,
+  "permissionSourceId": "f0004"
+ },
+ {
+  "id": "f0254",
+  "name": "内部资料 249",
+  "parentId": "f0167",
+  "docCount": 2,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0255",
+  "name": "报表说明 250",
+  "parentId": "f0197",
+  "docCount": 11,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0256",
+  "name": "招聘流程 251",
+  "parentId": "f0160",
+  "docCount": 5,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0257",
+  "name": "变更记录 252",
+  "parentId": "f0122",
+  "docCount": 6,
+  "permissionSourceId": "f0014"
+ },
+ {
+  "id": "f0258",
+  "name": "版本记录 253",
+  "parentId": "f0154",
+  "docCount": 6,
+  "permissionSourceId": "f0050"
+ },
+ {
+  "id": "f0259",
+  "name": "内部资料 254",
+  "parentId": "f0168",
+  "docCount": 7,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0260",
+  "name": "测试计划 255",
+  "parentId": "f0175",
+  "docCount": 12,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0261",
+  "name": "招聘流程 256",
+  "parentId": "f0180",
+  "docCount": 11,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0262",
+  "name": "绩效考核 257",
+  "parentId": "f0174",
+  "docCount": 6,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0263",
+  "name": "采购流程 258",
+  "parentId": "f0217",
+  "docCount": 8,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0264",
+  "name": "合同模板 259",
+  "parentId": "f0158",
+  "docCount": 10,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0265",
+  "name": "培训计划 260",
+  "parentId": "f0179",
+  "docCount": 7,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0266",
+  "name": "培训计划 261",
+  "parentId": "f0147",
+  "docCount": 5,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0267",
+  "name": "审批流 262",
+  "parentId": "f0116",
+  "docCount": 4,
+  "permissionSourceId": "f0031"
+ },
+ {
+  "id": "f0268",
+  "name": "权限模型 263",
+  "parentId": "f0134",
+  "docCount": 8,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0269",
+  "name": "备份恢复 264",
+  "parentId": "f0139",
+  "docCount": 6,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0270",
+  "name": "进阶用法 265",
+  "parentId": "f0208",
+  "docCount": 4,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0271",
+  "name": "故障复盘 266",
+  "parentId": "f0209",
+  "docCount": 6,
+  "permissionSourceId": "f0271"
+ },
+ {
+  "id": "f0272",
+  "name": "审批流 267",
+  "parentId": "f0126",
+  "docCount": 3,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0273",
+  "name": "性能调优 268",
+  "parentId": "f0212",
+  "docCount": 8,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0274",
+  "name": "巡检清单 269",
+  "parentId": "f0177",
+  "docCount": 3,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0275",
+  "name": "应急预案 270",
+  "parentId": "f0221",
+  "docCount": 7,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0276",
+  "name": "接口示例 271",
+  "parentId": "f0138",
+  "docCount": 6,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0277",
+  "name": "历史资料 272",
+  "parentId": "f0107",
+  "docCount": 8,
+  "permissionSourceId": "f0026"
+ },
+ {
+  "id": "f0278",
+  "name": "环境说明 273",
+  "parentId": "f0196",
+  "docCount": 7,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0279",
+  "name": "内部资料 274",
+  "parentId": "f0144",
+  "docCount": 5,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0280",
+  "name": "草稿箱 275",
+  "parentId": "f0171",
+  "docCount": 7,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0281",
+  "name": "上线检查 276",
+  "parentId": "f0113",
+  "docCount": 8,
+  "permissionSourceId": "f0004"
+ },
+ {
+  "id": "f0282",
+  "name": "发布流程 277",
+  "parentId": "f0109",
+  "docCount": 5,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0283",
+  "name": "采购流程 278",
+  "parentId": "f0125",
+  "docCount": 6,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0284",
+  "name": "账号管理 279",
+  "parentId": "f0169",
+  "docCount": 4,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0285",
+  "name": "变更记录 280",
+  "parentId": "f0106",
+  "docCount": 7,
+  "permissionSourceId": "f0026"
+ },
+ {
+  "id": "f0286",
+  "name": "部署手册 281",
+  "parentId": "f0130",
+  "docCount": 8,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0287",
+  "name": "数据字典 282",
+  "parentId": "f0149",
+  "docCount": 2,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0288",
+  "name": "绩效考核 283",
+  "parentId": "f0194",
+  "docCount": 4,
+  "permissionSourceId": "f0014"
+ },
+ {
+  "id": "f0289",
+  "name": "监控告警 284",
+  "parentId": "f0127",
+  "docCount": 6,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0290",
+  "name": "回滚预案 285",
+  "parentId": "f0110",
+  "docCount": 4,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0291",
+  "name": "外部共享 286",
+  "parentId": "f0151",
+  "docCount": 6,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0292",
+  "name": "权限模型 287",
+  "parentId": "f0136",
+  "docCount": 8,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0293",
+  "name": "常见问题 288",
+  "parentId": "f0200",
+  "docCount": 12,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0294",
+  "name": "环境说明 289",
+  "parentId": "f0185",
+  "docCount": 6,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0295",
+  "name": "质量报告 290",
+  "parentId": "f0224",
+  "docCount": 7,
+  "permissionSourceId": "f0004"
+ },
+ {
+  "id": "f0296",
+  "name": "部署手册 291",
+  "parentId": "f0111",
+  "docCount": 5,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0297",
+  "name": "入门指南 292",
+  "parentId": "f0128",
+  "docCount": 9,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0298",
+  "name": "培训计划 293",
+  "parentId": "f0205",
+  "docCount": 7,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0299",
+  "name": "入职指引 294",
+  "parentId": "f0178",
+  "docCount": 3,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0300",
+  "name": "回滚预案 295",
+  "parentId": "f0146",
+  "docCount": 10,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0301",
+  "name": "环境说明 296",
+  "parentId": "f0220",
+  "docCount": 6,
+  "permissionSourceId": "f0301"
+ },
+ {
+  "id": "f0302",
+  "name": "监控告警 297",
+  "parentId": "f0131",
+  "docCount": 5,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0303",
+  "name": "入职指引 298",
+  "parentId": "f0117",
+  "docCount": 6,
+  "permissionSourceId": "f0031"
+ },
+ {
+  "id": "f0304",
+  "name": "季度总结 299",
+  "parentId": "f0202",
+  "docCount": 7,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0305",
+  "name": "故障复盘 300",
+  "parentId": "f0211",
+  "docCount": 8,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0306",
+  "name": "归档资料 301",
+  "parentId": "f0159",
+  "docCount": 1,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0307",
+  "name": "培训材料 302",
+  "parentId": "f0195",
+  "docCount": 6,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0308",
+  "name": "容量规划 303",
+  "parentId": "f0121",
+  "docCount": 9,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0309",
+  "name": "停用资料 304",
+  "parentId": "f0203",
+  "docCount": 8,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0310",
+  "name": "部署手册 305",
+  "parentId": "f0120",
+  "docCount": 11,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0311",
+  "name": "资产清单 306",
+  "parentId": "f0206",
+  "docCount": 5,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0312",
+  "name": "培训计划 307",
+  "parentId": "f0193",
+  "docCount": 3,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0313",
+  "name": "资产清单 308",
+  "parentId": "f0165",
+  "docCount": 7,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0314",
+  "name": "升级指南 309",
+  "parentId": "f0225",
+  "docCount": 5,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0315",
+  "name": "试点项目 310",
+  "parentId": "f0135",
+  "docCount": 3,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0316",
+  "name": "应急预案 311",
+  "parentId": "f0218",
+  "docCount": 4,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0317",
+  "name": "入门指南 312",
+  "parentId": "f0216",
+  "docCount": 5,
+  "permissionSourceId": "f0001"
+ },
+ {
+  "id": "f0318",
+  "name": "版本记录 313",
+  "parentId": "f0108",
+  "docCount": 5,
+  "permissionSourceId": "f0002"
+ },
+ {
+  "id": "f0319",
+  "name": "值班手册 314",
+  "parentId": "f0198",
+  "docCount": 5,
+  "permissionSourceId": null
+ },
+ {
+  "id": "f0320",
+  "name": "值班手册 315",
+  "parentId": "f0112",
+  "docCount": 3,
+  "permissionSourceId": "f0004"
+ }
+]

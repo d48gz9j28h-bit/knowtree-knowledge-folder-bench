@@ -1,0 +1,45 @@
+@page "/documents"
+@inject JsonKnowledgeStore Store
+
+<PageTitle>文档</PageTitle>
+
+<h1>文档</h1>
+
+<p class="summary">
+    共 <span data-testid="doc-total">@documents.Count</span> 篇文档，分布在
+    <span data-testid="doc-folder-total">@folderNames.Count</span> 个文件夹。
+</p>
+
+<ul class="doc-list" data-testid="doc-list">
+    @foreach (var d in documents)
+    {
+        <li class="doc-row" data-doc-id="@d.Id" data-folder-id="@d.FolderId">
+            <span class="doc-title">@d.Title</span>
+            <span class="doc-folder">@(folderNames.TryGetValue(d.FolderId, out var n) ? n : d.FolderId)</span>
+        </li>
+    }
+</ul>
+
+<span data-testid="ready" data-ready="@(ready ? "1" : "0")" hidden></span>
+
+@code {
+    private List<DocumentSummary> documents = new();
+    private Dictionary<string, string> folderNames = new();
+    private bool ready;
+
+    protected override void OnInitialized()
+    {
+        var listed = Store.List();
+        folderNames = listed.Folders.ToDictionary(f => f.Id, f => f.Name);
+        documents = Store.AllDocuments();
+    }
+
+    protected override void OnAfterRender(bool firstRender)
+    {
+        if (firstRender)
+        {
+            ready = true;
+            StateHasChanged();
+        }
+    }
+}

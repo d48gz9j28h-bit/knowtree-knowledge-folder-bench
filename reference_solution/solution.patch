@@ -1,0 +1,361 @@
+diff --git a/src/KnowTree.Domain/Models.cs b/src/KnowTree.Domain/Models.cs
+index 986db1f..23cb550 100644
+--- a/src/KnowTree.Domain/Models.cs
++++ b/src/KnowTree.Domain/Models.cs
+@@ -98,4 +98,23 @@ public class PermissionUpdate
+     public string? Visibility { get; set; }
+     public List<string>? Roles { get; set; }
+     public bool Clear { get; set; }
+-}
+\ No newline at end of file
++}
++
++public class CycleInfo
++{
++    public List<string> FolderIds { get; set; } = new();
++    public List<string> Path { get; set; } = new();
++    public List<string> Names { get; set; } = new();
++}
++
++public class CycleReport
++{
++    public int Count { get; set; }
++    public List<CycleInfo> Cycles { get; set; } = new();
++}
++
++public class RepairResult
++{
++    public List<string> Repaired { get; set; } = new();
++    public int Remaining { get; set; }
++}
+diff --git a/src/KnowTree.Storage/JsonKnowledgeStore.cs b/src/KnowTree.Storage/JsonKnowledgeStore.cs
+index fdd0b72..832203f 100644
+--- a/src/KnowTree.Storage/JsonKnowledgeStore.cs
++++ b/src/KnowTree.Storage/JsonKnowledgeStore.cs
+@@ -8,6 +8,10 @@ namespace KnowTree.Storage;
+ /// folders.json holds the folder tree, documents.json the documents, permissions.json
+ /// the default permission and the per-folder rules. The seed files are copied into
+ /// the data directory on first start when a data file does not exist yet.
++///
++/// Every mutation validates the tree first and then recomputes the derived caches
++/// (document counts and permission sources) under the same lock, so concurrent
++/// requests can never observe or create a loop.
+ /// </summary>
+ public class JsonKnowledgeStore
+ {
+@@ -71,32 +75,44 @@ public class JsonKnowledgeStore
+         }
+     }
+ 
+-    private FolderSummary SummaryOf(Folder f) => new()
++    private FolderSummary SummaryOf(Folder folder)
+     {
+-        Id = f.Id,
+-        Name = f.Name,
+-        ParentId = f.ParentId,
+-        Depth = DepthOf(f),
+-        Path = PathOf(f),
+-        DocCount = f.DocCount,
+-        PermissionSourceId = f.PermissionSourceId,
+-    };
+-
+-    private int DepthOf(Folder folder)
+-    {
+-        if (folder.ParentId is null) return 1;
+-        return 1 + DepthOf(Find(folder.ParentId)!);
+-    }
+-
+-    private string PathOf(Folder folder)
+-    {
+-        if (folder.ParentId is null) return folder.Name;
+-        return PathOf(Find(folder.ParentId)!) + " / " + folder.Name;
++        // Walk parent pointers with a visited set so a broken data set can never hang a request.
++        var names = new List<string>();
++        var seen = new HashSet<string>();
++        var depth = 0;
++        var loop = false;
++        var current = folder;
++        while (current is not null)
++        {
++            if (!seen.Add(current.Id))
++            {
++                loop = true;
++                break;
++            }
++            names.Insert(0, current.Name);
++            depth++;
++            current = current.ParentId is null ? null : Find(current.ParentId);
++        }
++        return new FolderSummary
++        {
++            Id = folder.Id,
++            Name = folder.Name,
++            ParentId = folder.ParentId,
++            Depth = loop ? -1 : depth,
++            Path = loop ? "(循环) " + folder.Name : string.Join(" / ", names),
++            DocCount = folder.DocCount,
++            PermissionSourceId = folder.PermissionSourceId,
++        };
+     }
+ 
+-    /// <summary>Sets the new parent and persists the tree.</summary>
++    /// <summary>
++    /// Moves a folder under a new parent. The whole validation and the mutation happen
++    /// under the store lock, so two concurrent moves cannot both pass the check.
++    /// </summary>
+     public MoveResult Move(string folderId, string? targetParentId)
+     {
++        if (string.IsNullOrEmpty(targetParentId)) targetParentId = null;
+         lock (_gate)
+         {
+             var folder = Find(folderId);
+@@ -104,7 +120,49 @@ public class JsonKnowledgeStore
+             {
+                 return new MoveResult { Ok = false, Status = 404, Error = "not_found", Message = "文件夹不存在" };
+             }
++            if (targetParentId is not null)
++            {
++                if (targetParentId == folderId)
++                {
++                    return new MoveResult { Ok = false, Status = 409, Error = "self", Message = "不能把文件夹移动到它自己" };
++                }
++                var target = Find(targetParentId);
++                if (target is null)
++                {
++                    return new MoveResult { Ok = false, Status = 404, Error = "target_not_found", Message = "目标文件夹不存在" };
++                }
++                // Walk up from the target: meeting the moved folder means the target is one
++                // of its descendants, which would close a loop.
++                var seen = new HashSet<string>();
++                var current = target;
++                while (current is not null)
++                {
++                    if (current.Id == folderId)
++                    {
++                        return new MoveResult
++                        {
++                            Ok = false,
++                            Status = 409,
++                            Error = "descendant",
++                            Message = "不能把文件夹移动到自己的下级，否则会形成循环",
++                        };
++                    }
++                    if (!seen.Add(current.Id))
++                    {
++                        return new MoveResult
++                        {
++                            Ok = false,
++                            Status = 409,
++                            Error = "cycle",
++                            Message = "目标位置已经处在循环中，请先修复循环",
++                        };
++                    }
++                    current = current.ParentId is null ? null : Find(current.ParentId);
++                }
++            }
+             folder.ParentId = targetParentId;
++            RecomputeDocCounts();
++            RefreshPermissionSources();
+             Persist();
+             return new MoveResult { Ok = true, FolderId = folderId, ParentId = targetParentId };
+         }
+@@ -160,7 +218,6 @@ public class JsonKnowledgeStore
+     private PermissionView PermissionViewOf(Folder folder)
+     {
+         var explicitRule = _permissions.Rules.FirstOrDefault(r => r.FolderId == folder.Id);
+-        // Effective permission is read from the cached source folder stored on the folder.
+         var sourceId = folder.PermissionSourceId;
+         var sourceRule = sourceId is null
+             ? null
+@@ -201,14 +258,18 @@ public class JsonKnowledgeStore
+         }
+     }
+ 
+-    /// <summary>Recomputes the cached permission source of every folder along the current tree.</summary>
++    /// <summary>
++    /// Recomputes the cached permission source of every folder: the nearest
++    /// ancestor-or-self that carries a rule, or null for the workspace default.
++    /// </summary>
+     private void RefreshPermissionSources()
+     {
+         foreach (var folder in _folders)
+         {
+             string? source = null;
++            var seen = new HashSet<string>();
+             var current = folder;
+-            while (current is not null)
++            while (current is not null && seen.Add(current.Id))
+             {
+                 if (_permissions.Rules.Any(r => r.FolderId == current.Id))
+                 {
+@@ -221,6 +282,156 @@ public class JsonKnowledgeStore
+         }
+     }
+ 
++    /// <summary>
++    /// Recomputes the cached document count of every folder: the number of documents
++    /// in the folder itself plus all of its descendants. Works top-down from the roots
++    /// with a visited set, so a broken data set cannot recurse forever.
++    /// </summary>
++    private void RecomputeDocCounts()
++    {
++        var direct = new Dictionary<string, int>();
++        foreach (var d in _documents)
++        {
++            direct[d.FolderId] = direct.GetValueOrDefault(d.FolderId) + 1;
++        }
++        var children = new Dictionary<string, List<string>>();
++        foreach (var f in _folders) children[f.Id] = new List<string>();
++        foreach (var f in _folders)
++        {
++            if (f.ParentId is not null && children.ContainsKey(f.ParentId)) children[f.ParentId].Add(f.Id);
++        }
++
++        var computed = new Dictionary<string, int>();
++        foreach (var root in _folders.Where(f => f.ParentId is null).Select(f => f.Id))
++        {
++            var stack = new Stack<(string Id, bool Expanded)>();
++            var onStack = new HashSet<string>();
++            stack.Push((root, false));
++            while (stack.Count > 0)
++            {
++                var (id, expanded) = stack.Pop();
++                if (!expanded)
++                {
++                    if (computed.ContainsKey(id)) continue;
++                    if (!onStack.Add(id)) continue;
++                    stack.Push((id, true));
++                    foreach (var child in children[id])
++                    {
++                        if (!computed.ContainsKey(child) && !onStack.Contains(child)) stack.Push((child, false));
++                    }
++                }
++                else
++                {
++                    var total = direct.GetValueOrDefault(id);
++                    foreach (var child in children[id]) total += computed.GetValueOrDefault(child);
++                    computed[id] = total;
++                    onStack.Remove(id);
++                }
++            }
++        }
++        // Folders that are not reachable from any top-level folder (part of a loop) still
++        // get a best-effort count from their own documents and any already-computed children.
++        foreach (var f in _folders)
++        {
++            if (computed.ContainsKey(f.Id)) continue;
++            var total = direct.GetValueOrDefault(f.Id);
++            foreach (var child in children[f.Id]) total += computed.GetValueOrDefault(child);
++            computed[f.Id] = total;
++        }
++        foreach (var f in _folders) f.DocCount = computed.GetValueOrDefault(f.Id);
++    }
++
++    // ---- loop detection and repair ----
++
++    /// <summary>
++    /// Finds loops in the folder tree. Each loop is reported following parent pointers
++    /// (folderIds[i].parentId == folderIds[(i + 1) % n]); path repeats the first id.
++    /// </summary>
++    public CycleReport Cycles()
++    {
++        lock (_gate)
++        {
++            var report = new CycleReport();
++            var state = new Dictionary<string, int>();
++            foreach (var f in _folders) state[f.Id] = 0;
++            var seenCycles = new HashSet<string>();
++
++            foreach (var start in _folders)
++            {
++                if (state[start.Id] != 0) continue;
++                var chain = new List<string>();
++                var indexOnChain = new Dictionary<string, int>();
++                var current = start;
++                while (current is not null)
++                {
++                    if (indexOnChain.TryGetValue(current.Id, out var pos))
++                    {
++                        var ids = chain.Skip(pos).ToList();
++                        var key = string.Join(",", ids.OrderBy(x => x, StringComparer.Ordinal));
++                        if (seenCycles.Add(key))
++                        {
++                            var ordered = RotateToSmallest(ids);
++                            report.Cycles.Add(new CycleInfo
++                            {
++                                FolderIds = ordered,
++                                Path = ordered.Concat(new[] { ordered[0] }).ToList(),
++                                Names = ordered.Select(id => Find(id)?.Name ?? id).ToList(),
++                            });
++                        }
++                        break;
++                    }
++                    if (state.TryGetValue(current.Id, out var st) && st == 2) break;
++                    state[current.Id] = 1;
++                    chain.Add(current.Id);
++                    indexOnChain[current.Id] = chain.Count - 1;
++                    current = current.ParentId is null ? null : Find(current.ParentId);
++                }
++                foreach (var id in chain) state[id] = 2;
++            }
++            report.Count = report.Cycles.Count;
++            return report;
++        }
++    }
++
++    private static List<string> RotateToSmallest(List<string> ids)
++    {
++        if (ids.Count == 0) return ids;
++        var minIndex = 0;
++        for (var i = 1; i < ids.Count; i++)
++        {
++            if (string.CompareOrdinal(ids[i], ids[minIndex]) < 0) minIndex = i;
++        }
++        return ids.Skip(minIndex).Concat(ids.Take(minIndex)).ToList();
++    }
++
++    /// <summary>
++    /// Breaks every loop by lifting one folder of the loop to the top level. Documents
++    /// stay where they are; the derived caches are recomputed afterwards.
++    /// </summary>
++    public RepairResult RepairCycles()
++    {
++        lock (_gate)
++        {
++            var report = Cycles();
++            var repaired = new List<string>();
++            foreach (var cycle in report.Cycles)
++            {
++                var breakId = cycle.FolderIds[0];
++                var folder = Find(breakId);
++                if (folder is null) continue;
++                folder.ParentId = null;
++                repaired.Add(breakId);
++            }
++            if (repaired.Count > 0)
++            {
++                RecomputeDocCounts();
++                RefreshPermissionSources();
++                Persist();
++            }
++            return new RepairResult { Repaired = repaired, Remaining = Cycles().Count };
++        }
++    }
++
+     private static PermissionRule CloneRule(PermissionRule rule, string? folderId = null) => new()
+     {
+         FolderId = folderId ?? rule.FolderId,
+diff --git a/src/KnowTree.Web/Program.cs b/src/KnowTree.Web/Program.cs
+index 9a2be2e..a669a25 100644
+--- a/src/KnowTree.Web/Program.cs
++++ b/src/KnowTree.Web/Program.cs
+@@ -66,4 +66,8 @@ app.MapPost("/api/folders/{id}/move", async (string id, HttpRequest request, Jso
+     return Results.Ok(new { ok = true, folderId = result.FolderId, parentId = result.ParentId });
+ });
+ 
++app.MapGet("/api/folders/cycles", (JsonKnowledgeStore store) => Results.Ok(store.Cycles()));
++
++app.MapPost("/api/folders/repair-cycles", (JsonKnowledgeStore store) => Results.Ok(store.RepairCycles()));
++
+ app.Run();
+\ No newline at end of file
