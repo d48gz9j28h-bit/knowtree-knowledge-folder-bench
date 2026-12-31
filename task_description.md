@@ -18,7 +18,7 @@ KnowTree 是一个内部知识库：目录是一棵 5 层的文件夹树，下�
 - `documents.json` - 数组，每项 `{ id, title, folderId, body, updatedAt }`。
 - `permissions.json` - `{ default: { visibility, roles }, rules: [ { folderId, visibility, roles } ] }`。
 
-以上文件里的字段名与含义（`id`、`name`、`parentId`、`docCount`、`permissionSourceId`、`folderId`、`visibility`、`roles`）必须保持；可以新增字段，不能改名或删除。页面结构标记（`data-testid`、`.folder-row`、`.doc-row`、`.perm-row` 等）请保持不变。
+以上文件里的字段名与含义（`id`、`name`、`parentId`、`docCount`、`permissionSourceId`、`folderId`、`visibility`、`roles`）必须保持；可以新增字段，不能改名或删除。页面结构标记（`data-testid`、`.folder-row`、`.doc-row`、`.perm-row` 及其上的 `data-folder-id`、`data-explicit`、`data-effective-visibility`、`data-ready`；目录树里的 `.folder-count`；文档总数 `data-testid="doc-total"`）是评测钩子，请原样保留，别改名或删除。
 
 页面：
 
