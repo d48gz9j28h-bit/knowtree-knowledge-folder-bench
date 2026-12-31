@@ -12,6 +12,9 @@ def free_port():
 
 
 def find_chrome():
+    env_exe = os.environ.get('CHROME_BIN') or os.environ.get('CHROME_PATH')
+    if env_exe and os.path.exists(env_exe):
+        return env_exe
     for c in ('/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
               '/Applications/Chromium.app/Contents/MacOS/Chromium'):
         if os.path.exists(c):
@@ -42,6 +45,7 @@ class Chrome:
         self.exe = find_chrome()
         self.proc = subprocess.Popen(
             [self.exe, '--headless=new', '--no-proxy-server', '--disable-gpu', '--no-first-run',
+             '--disable-dev-shm-usage', *(['--no-sandbox'] if (os.environ.get('CHROME_NO_SANDBOX') or (hasattr(os, 'geteuid') and os.geteuid() == 0)) else []),
              '--no-default-browser-check', '--disable-background-networking', '--disable-sync',
              '--remote-debugging-port=%d' % self.port, '--user-data-dir=' + profile_dir,
              '--window-size=%d,%d' % (width, height), 'about:blank'],
